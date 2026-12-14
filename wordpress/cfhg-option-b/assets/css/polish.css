@@ -1912,3 +1912,24 @@ ul.cfhg-jump {
 		scroll-behavior: auto;
 	}
 }
+
+/* On the Research page the surname ribbon sits inside the page, as a rounded band. */
+.cfhg-page__section .cfhg-ribbon {
+	overflow: hidden;
+	margin-top: var(--cfhg-sp-xs);
+	border-radius: var(--cfhg-r-lg);
+}
+
+@media (max-width: 699px) {
+	.cfhg-page__section .cfhg-ribbon {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.cfhg-page__section .cfhg-ribbon__label {
+		padding: 1rem 1.25rem 0;
+	}
+
+	.cfhg-page__section .cfhg-ribbon__label::after {
+		display: none;
+	}
+}

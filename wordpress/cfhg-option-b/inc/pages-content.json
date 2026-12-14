@@ -30,9 +30,9 @@
    {
     "id": "names",
     "heading": "Surnames we’re researching",
-    "html": "<p>Researching one of these families? Email us and we’ll put you in touch with the member researching them.</p>",
+    "html": "<p>Researching one of these families? <a href=\"#cfhg-page-ask\">Ask us</a> and we’ll put you in touch with the member researching them.</p>",
     "shortcodes": [
-     "[cfhg_surnames]"
+     "[cfhg_surname_ribbon label=\"Some of the names our members are tracing\"]"
     ]
    },
    {
