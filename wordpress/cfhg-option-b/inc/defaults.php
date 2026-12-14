@@ -34,18 +34,18 @@ function cfhg_defaults() {
 		'home_title'             => __( 'Caribbean Family History Group: trace your Caribbean family in Solihull and online', 'cfhg' ),
 
 		/* Opening panel: words on the left, a photograph in a large circle on the right. */
-		'hero_heading'           => __( 'Trace your Caribbean family with people who’ve done it', 'cfhg' ),
+		'hero_heading'           => __( 'Trace your Caribbean family alongside people with years of experience', 'cfhg' ),
 		'hero_text'              => __( 'We’re a volunteer group helping people trace families from Jamaica, Barbados, Trinidad, St Kitts and Nevis and right across the Caribbean. We meet on the last Saturday of the month at Solihull Core Library and on Zoom.', 'cfhg' ),
 		'hero_primary_label'     => __( 'Come to a meeting', 'cfhg' ),
 		'hero_primary_url'       => '#next-meeting',
 		'hero_secondary_label'   => __( 'New to this? Start here', 'cfhg' ),
 		'hero_secondary_url'     => '#start-here',
-		'hero_proof_text'        => __( 'Members join us from across the UK, the USA, Jamaica and Trinidad.', 'cfhg' ),
+		'hero_proof_text'        => __( 'Members join us from the UK, the USA and across the Caribbean.', 'cfhg' ),
 		'hero_image'             => 0,
 
 		/* Who we are: a white card between two snapshot photographs. */
 		'intro_title'            => __( 'Who we are', 'cfhg' ),
-		'intro_text'             => __( "We’re like-minded people who enjoy family history. Some of us have been researching for more than forty years; some of us started a few months ago. A few of us are experts in a particular island or in military records.\n\nWe’re all still learning, so we share what we find. Bring a name, a photograph or a question, and someone at the table will usually know where to look next.\n\nMembers join us from across the UK, the USA, Jamaica and Trinidad.", 'cfhg' ),
+		'intro_text'             => __( "We’re community-minded people who enjoy researching Caribbean diaspora family history. Some of us have been researching for more than forty years; some of us started a few months ago. Between us we have island experts, and we can guide you on military records, including the British West Indies Regiment.\n\nWe’re all still learning, so we share what we find. Bring a name, a photograph or a question, and someone at the table will usually know where to look next.\n\nMembers join us from the UK, the USA and across the Caribbean.", 'cfhg' ),
 		'intro_link_label'       => __( 'About the group', 'cfhg' ),
 		'intro_link_url'         => '/who-we-are/',
 		'intro_photo_1'          => 0,
@@ -53,7 +53,7 @@ function cfhg_defaults() {
 
 		/* Meetings */
 		'meeting_kicker'         => __( 'Next meeting', 'cfhg' ),
-		'meeting_heading'        => __( 'Your first visit is free', 'cfhg' ),
+		'meeting_heading'        => __( 'New members welcome. Your first visit is free.', 'cfhg' ),
 		'meeting_venue'          => __( 'Solihull Core Library, first floor computer room', 'cfhg' ),
 		'meeting_short_where'    => __( 'Solihull Core Library and Zoom', 'cfhg' ),
 		/* ASSUMPTION: the Zoom link is sent out by email rather than published. */
@@ -85,11 +85,9 @@ function cfhg_defaults() {
 			"\n",
 			array(
 				__( '40+ | years: the longest any of us has been researching | pocket-watch', 'cfhg' ),
-				__( '2011 | the year Solihull Libraries became a FamilySearch affiliate, at our request | book-stack', 'cfhg' ),
-				__( '9 | meetings a year, on the last Saturday of the month | calendar', 'cfhg' ),
-				__( '3 | island research groups: Jamaica, Barbados, and St Kitts and Nevis | three-islands', 'cfhg' ),
-				__( '4 | countries our members join from | globe-plane', 'cfhg' ),
-				__( '£0 | for your first visit | ticket', 'cfhg' ),
+				__( '2011 | the year Solihull Libraries became a FamilySearch affiliate | book-stack', 'cfhg' ),
+				__( '18+ | meetings a year: 9 main meetings and at least 9 island sub-group meetings | calendar', 'cfhg' ),
+				__( '3 | island sub-groups, for Jamaica, Barbados, and St Kitts and Nevis | three-islands', 'cfhg' ),
 			)
 		),
 
@@ -117,9 +115,9 @@ function cfhg_defaults() {
 		'islands_list'           => implode(
 			"\n",
 			array(
-				__( 'Jamaica | /jamaica/ | Island research group', 'cfhg' ),
-				__( 'Barbados | /barbados/ | Island research group', 'cfhg' ),
-				__( 'St Kitts and Nevis | /st-kitts-and-nevis/ | Island research group', 'cfhg' ),
+				__( 'Jamaica | /jamaica/ |', 'cfhg' ),
+				__( 'Barbados | /barbados/ |', 'cfhg' ),
+				__( 'St Kitts and Nevis | /st-kitts-and-nevis/ |', 'cfhg' ),
 				__( 'Trinidad and Tobago | /trinidad-and-tobago/ |', 'cfhg' ),
 				__( 'Other Caribbean islands | /other-islands/ |', 'cfhg' ),
 			)
@@ -135,7 +133,7 @@ function cfhg_defaults() {
 
 		/* Research help */
 		'help_heading'           => __( 'Stuck? Ask us.', 'cfhg' ),
-		'help_text'              => __( 'Between us we cover Jamaica, the other islands and military records. Tell us who you’re looking for and what you’ve tried so far, and we’ll pass your question to the person best placed to help. We’re all volunteers, so a reply can take a little while.', 'cfhg' ),
+		'help_text'              => __( 'Between us we cover Jamaica, the other islands and military records. Fill in our contact form: tell us who you’re looking for and what you’ve tried so far, and we’ll pass your question to the person best placed to help. We’re all volunteers, so a reply can take a little while. You’re also welcome to bring your research questions to our main and sub-group meetings, and we’ll give you our view on where to look next.', 'cfhg' ),
 		'help_cta_label'         => __( 'Ask a research question', 'cfhg' ),
 		'help_cta_url'           => '/contact/',
 		'help_image'             => 0,
@@ -143,7 +141,7 @@ function cfhg_defaults() {
 		/* Membership: a photograph band with a large word across it. */
 		'join_big'               => __( 'Come along', 'cfhg' ),
 		'join_heading'           => __( 'Join the group for £20 a year', 'cfhg' ),
-		'join_text'              => __( 'Come to a meeting first and see if we’re for you. Membership is paid through the Family History Federation. Our AGM is held every May, and committee roles open up each year if you’d like to get more involved.', 'cfhg' ),
+		'join_text'              => __( 'Come to a meeting first and see some of the work we do. If you’d like to join as a full member, annual membership is £20, paid through the Family History Federation. Our AGM is held every May, and committee roles open up each year if you’d like to get more involved.', 'cfhg' ),
 		'join_cta_label'         => __( 'Become a member', 'cfhg' ),
 		'join_cta_url'           => '/join/',
 		'join_secondary_label'   => __( 'Questions? Email us', 'cfhg' ),
@@ -154,8 +152,8 @@ function cfhg_defaults() {
 		'partners_list'          => implode(
 			"\n",
 			array(
-				__( 'Solihull Libraries | Our meetings happen at Solihull Core Library. At our request it became a FamilySearch affiliate in 2011, and every Solihull library now gives free access to FamilySearch’s digitised records. | https://www.solihull.gov.uk/libraries', 'cfhg' ),
-				__( 'The WAWI Project | Why Are West Indians in this Country. We have worked alongside each other since around 2010 and host the Windrush Dinner and Dance together every June. |', 'cfhg' ),
+				__( 'Solihull Libraries | Our meetings happen at Solihull Core Library, with members joining on Zoom at the same time. It became a FamilySearch affiliate in 2011, and every Solihull library now gives free access to FamilySearch’s digitised records. | https://www.solihull.gov.uk/libraries', 'cfhg' ),
+				__( 'The WAWI Project | Why Are West Indians in this Country. We have worked alongside each other since around 2010 and host the Windrush Dinner and Dance together every June. | https://www.whyarewestindians.co.uk/', 'cfhg' ),
 				__( 'Family History Federation | We are a member society of the Federation, which promotes family history research and handles our membership payments. | https://familyhistoryfederation.com/', 'cfhg' ),
 			)
 		),

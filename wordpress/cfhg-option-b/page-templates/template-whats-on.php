@@ -45,9 +45,9 @@ get_header();
 						<?php endif; ?>
 					</div>
 					<ul class="cfhg-whats-on__glance">
-						<li class="cfhg-whats-on__fact cfhg-whats-on__fact--ticket"><?php echo esc_html( cfhg_mod( 'meeting_heading' ) ); ?></li>
+						<li class="cfhg-whats-on__fact cfhg-whats-on__fact--ticket"><?php esc_html_e( 'Your first visit is free', 'cfhg' ); ?></li>
 						<li class="cfhg-whats-on__fact cfhg-whats-on__fact--signpost"><?php echo esc_html( cfhg_mod( 'meeting_short_where' ) ); ?></li>
-						<li class="cfhg-whats-on__fact cfhg-whats-on__fact--tree"><?php esc_html_e( 'Beginners always welcome', 'cfhg' ); ?></li>
+						<li class="cfhg-whats-on__fact cfhg-whats-on__fact--tree"><?php esc_html_e( 'New members and beginner researchers always welcome', 'cfhg' ); ?></li>
 					</ul>
 					<div class="cfhg-actions">
 						<?php echo cfhg_button( __( 'See what’s coming up', 'cfhg' ), '#cfhg-whats-on-next', 'mark' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>

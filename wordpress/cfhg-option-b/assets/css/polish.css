@@ -1724,3 +1724,12 @@ ul.cfhg-jump {
 		font-size: 0;
 	}
 }
+
+/* Who we work with: the partner notes were light grey at weight 300, too faint
+   to read comfortably (review feedback). Full ink, regular weight. */
+.cfhg-partners__list .cfhg-partner__text {
+	color: var(--cfhg-ink);
+	font-weight: 400;
+	font-size: 1.0625rem;
+	line-height: 1.6;
+}

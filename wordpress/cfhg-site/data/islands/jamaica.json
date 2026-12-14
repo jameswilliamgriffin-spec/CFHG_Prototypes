@@ -4,7 +4,7 @@
 	"name": "Jamaica",
 	"draft": true,
 	"checked": "",
-	"illustration": "island-jamaica-blue-mountains",
+	"illustration": "island-jamaica-photo",
 	"intro": "Jamaica has some of the best-kept records in the Caribbean, from Church of England registers that go back to the 1660s to civil registration from 1878. Most of us in the group are researching Jamaican families, and our Jamaica sub-group meets regularly.",
 	"map_credit": "Map data © OpenStreetMap contributors, via geoBoundaries. Licensed CC BY-SA 2.0.",
 	"parish_note": "In 1867 Jamaica's 22 parishes were merged into the 14 we know today. Records from before then use the old names, so each parish below lists the old parishes it took over.",
@@ -79,6 +79,7 @@
 			"slug": "trelawny",
 			"name": "Trelawny",
 			"town": "Falmouth",
+			"note": "Formed in 1770 from the eastern half of St James.",
 			"old": [],
 			"aliases": [
 				"Trelawney",
@@ -89,6 +90,7 @@
 			"slug": "st-james",
 			"name": "St James",
 			"town": "Montego Bay",
+			"note": "In 1770 the eastern half of St James became the parish of Trelawny.",
 			"old": [],
 			"aliases": [
 				"Saint James",
@@ -119,6 +121,7 @@
 			"slug": "st-elizabeth",
 			"name": "St Elizabeth",
 			"town": "Black River",
+			"note": "In 1814 the eastern half of St Elizabeth became the parish of Manchester.",
 			"old": [],
 			"aliases": [
 				"Saint Elizabeth",
@@ -129,6 +132,7 @@
 			"slug": "manchester",
 			"name": "Manchester",
 			"town": "Mandeville",
+			"note": "Formed late, in 1814, from the eastern half of St Elizabeth.",
 			"old": [],
 			"aliases": [
 				"Mandeville"
@@ -174,7 +178,7 @@
 		{
 			"title": "Registrar General's Department",
 			"text": "Jamaica's official records of births, marriages and deaths, and the older church registers. Order certificates here.",
-			"url": "https://www.rgd.gov.jm",
+			"url": "https://www.nira.gov.jm",
 			"online": true,
 			"check": "",
 			"link": "Visit the Registrar General's Department"
@@ -189,7 +193,7 @@
 		},
 		{
 			"title": "Slave registers and compensation records",
-			"text": "Registers of enslaved people made every three years from 1817 to 1834, at The National Archives (series T 71), and searchable on Ancestry. The Legacies of British Slavery database at UCL covers the owners and estates paid compensation.",
+			"text": "Registers of enslaved people made every three years from 1817 to 1832, at The National Archives (series T 71), and searchable on Ancestry. The Legacies of British Slavery database at UCL covers the owners and estates paid compensation.",
 			"url": "https://www.ucl.ac.uk/lbs/",
 			"online": true,
 			"check": "",
@@ -197,11 +201,19 @@
 		},
 		{
 			"title": "Jamaican Family Search",
-			"text": "Transcribed almanacs, lists of landholders and other early sources, gathered over many years.",
+			"text": "Transcribed almanacs, lists of landholders, Jewish and Catholic registers and other early sources, gathered over many years.",
 			"url": "http://www.jamaicanfamilysearch.com",
 			"online": true,
 			"check": "Free and subscription parts.",
 			"link": "Visit Jamaican Family Search"
+		},
+		{
+			"title": "Jamaican Ancestral Records",
+			"text": "Names of ancestors taken from tombstones in churches, cemeteries and private burial sites across Jamaica.",
+			"url": "https://jamaicanancestralrecords.com/",
+			"online": true,
+			"check": "",
+			"link": "Search Jamaican Ancestral Records"
 		},
 		{
 			"title": "At Solihull Core Library",
@@ -279,7 +291,7 @@
 			{
 				"id": "civil",
 				"title": "Civil registration",
-				"why": "From 1878 births and deaths, and from about 1880 marriages, were registered with the state. The registers give names, dates, places and parents.",
+				"why": "From 1878 births and deaths, and from 1880 marriages, were registered with the state. The registers give names, dates, places and parents.",
 				"where": "FamilySearch (free), or order a certificate from the Registrar General's Department.",
 				"url": "https://www.familysearch.org/search/collection/1538386",
 				"for": [
@@ -323,7 +335,7 @@
 			},
 			{
 				"id": "slave-registers",
-				"title": "Slave registers, 1817 to 1834",
+				"title": "Slave registers, 1817 to 1832",
 				"why": "Every three years, owners had to list the people they enslaved, with names, ages, colour and country of birth. They can link a family across a generation.",
 				"where": "The National Archives (T 71), searchable on Ancestry.",
 				"url": "https://discovery.nationalarchives.gov.uk/details/r/C2584265",
@@ -333,7 +345,7 @@
 					"death"
 				],
 				"from": 1817,
-				"to": 1834,
+				"to": 1832,
 				"rank": 1
 			},
 			{
@@ -406,7 +418,7 @@
 			{
 				"id": "gleaner",
 				"title": "The Gleaner newspaper",
-				"why": "Published since 1834: notices of births, marriages and deaths, court cases, and lists of people leaving the island.",
+				"why": "Founded in 1834. The online archive holds issues from 1864 to almost the present day, though some are missing or poorly scanned throughout. Look for notices of births, marriages and deaths, court cases, and lists of people leaving the island.",
 				"where": "The Gleaner archive (subscription), and free at some libraries.",
 				"url": "https://gleaner.newspaperarchive.com",
 				"for": [
@@ -416,7 +428,7 @@
 					"britain",
 					"land"
 				],
-				"from": 1834,
+				"from": 1864,
 				"to": 2100,
 				"rank": 5
 			}
@@ -434,7 +446,11 @@
 		},
 		{
 			"year": 1878,
-			"label": "Civil registration of births, marriages and deaths begins."
+			"label": "Civil registration of births and deaths begins."
+		},
+		{
+			"year": 1880,
+			"label": "Civil registration of marriages begins."
 		}
 	],
 	"areas_changed": 1867

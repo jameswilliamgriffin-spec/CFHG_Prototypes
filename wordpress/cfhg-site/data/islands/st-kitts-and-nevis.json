@@ -4,7 +4,7 @@
 	"name": "St Kitts and Nevis",
 	"draft": true,
 	"checked": "",
-	"illustration": "island-st-kitts-nevis-narrows",
+	"illustration": "island-st-kitts-nevis-photo",
 	"intro": "St Kitts and Nevis are two islands that share one set of records. Early registers were lost to war, fire and hurricanes, so what survives starts later than on some islands: church baptisms from 1716, and civil registration from 1859. Our St Kitts, Nevis and Anguilla research group, for members, meets at Solihull Core Library and on Zoom.",
 	"map_credit": "Map data © OpenStreetMap contributors, via geoBoundaries. Licensed CC BY-SA 2.0.",
 	"parish_note": "St Kitts has nine parishes and Nevis has five. Many parish names include their main village, such as St Thomas Middle Island.",
@@ -139,6 +139,14 @@
 			"online": true,
 			"link": "Search St Kitts and Nevis on FamilySearch",
 			"check": "Confirm which collections can be viewed at home."
+		},
+		{
+			"title": "Hazel Brookes, researcher",
+			"text": "Hazel offers genealogical research in St Kitts and Nevis. Where possible she gets copies of baptism, marriage and burial records from the churches, and with your authorisation she can get birth, marriage and death records from the civil registry. She also gives general advice if you'd like to do the research yourself, which she always recommends.",
+			"url": "mailto:brookesh2020@gmail.com",
+			"online": false,
+			"check": "Fathia sent Hazel's details on 14 December 2026. Confirm Hazel is happy for her email to be published.",
+			"link": "Email Hazel Brookes"
 		},
 		{
 			"title": "At Solihull Core Library",

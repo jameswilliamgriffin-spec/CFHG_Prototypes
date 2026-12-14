@@ -208,7 +208,7 @@ function cfhg_site_parish_map_shortcode( $atts ) {
 			$count ? '<span class="cfhg-parishes__count" title="' . esc_attr__( 'Surnames being researched here', 'cfhg-site' ) . '">' . (int) $count . '</span>' : ''
 		);
 
-		$body = empty( $parish['town'] ) ? '' : '<p class="cfhg-parish__town">' . esc_html( sprintf( /* translators: %s: town. */ __( 'Main town: %s', 'cfhg-site' ), $parish['town'] ) ) . '</p>';
+		$body = empty( $parish['town'] ) ? '' : '<p class="cfhg-parish__town">' . esc_html( sprintf( /* translators: %s: the parish capital. */ __( 'Capital: %s', 'cfhg-site' ), $parish['town'] ) ) . '</p>';
 		if ( ! empty( $parish['old'] ) && $changed ) {
 			/* translators: %d: year. */
 			$body .= '<p class="cfhg-parish__old"><strong>' . esc_html( sprintf( __( 'Before %d, also search:', 'cfhg-site' ), $changed ) ) . '</strong> ' . esc_html( implode( ', ', $parish['old'] ) ) . '</p>';

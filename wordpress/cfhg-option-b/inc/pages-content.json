@@ -33,7 +33,7 @@
    {
     "id": "ask",
     "heading": "Stuck? Ask us",
-    "html": "<p>Between us we cover Jamaica, the other islands and military records. Tell us who you’re looking for and what you’ve tried so far, and we’ll pass your question to the person best placed to help. Email us ({email}). We’re all volunteers, so a reply can take a little while.</p><p>At Solihull Core Library you can use FamilySearch and Ancestry for free, and see records for some islands that aren’t online at home. Come to a meeting and we’ll show you.</p>"
+    "html": "<p>Between us we cover Jamaica, the other islands and military records. Fill in our <a href=\"/contact/\">contact form</a> or email us ({email}): tell us who you’re looking for and what you’ve tried so far, and we’ll pass your question to the person best placed to help. We’re all volunteers, so a reply can take a little while.</p><p>You’re also welcome to bring your research questions to our main and sub-group meetings, and we’ll give you our view on where to look next.</p><p>At Solihull Core Library you can use FamilySearch and Ancestry for free, and see records for some islands that aren’t online at home. Come to a meeting and we’ll show you.</p>"
    }
   ],
   "hero_links": [
@@ -72,7 +72,7 @@
  },
  "who-we-are": {
   "title": "Who we are",
-  "lead": "Volunteers helping people trace their Caribbean families, in Solihull and online, since 2008. We love family history, and we’re here to help you find yours.",
+  "lead": "Volunteers helping people trace their Caribbean families, in Solihull and online, since 2008. We love researching family history, and we’re here to help you find yours.",
   "image": "group-at-a-library-table",
   "tone": "coral",
   "cta": true,
@@ -88,7 +88,7 @@
    {
     "id": "story",
     "heading": "Our story so far",
-    "html": "<p>Some of our founder members are still on the committee today. Newer members have joined them, so between us we have a wide range of experience in researching ancestors across the Caribbean.</p><ol class=\"cfhg-milestones\"><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2008</p><h3 class=\"cfhg-milestone__title\">The group begins</h3><p>Courses in Caribbean family history are made from a ten-week British beginners’ class, reshaped for people with Caribbean heritage.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2010</p><h3 class=\"cfhg-milestone__title\">Working with WAWI</h3><p>We start working alongside the WAWI Project (Why Are West Indians in this Country). Together we host the Windrush Dinner and Dance every June.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2011</p><h3 class=\"cfhg-milestone__title\">Records at the library</h3><p>At our request, Solihull Libraries become a FamilySearch affiliate. Every Solihull library now gives free access to FamilySearch’s digitised records.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2021</p><h3 class=\"cfhg-milestone__title\">Records unlocked</h3><p>Our Barbados group finds that registers they need on FamilySearch are locked, and asks for them to be opened. They can now be viewed anywhere in the world.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2022</p><h3 class=\"cfhg-milestone__title\">Our first open day</h3><p>A Black History Month exhibition and open day at Solihull Library, on tracing ancestors from the period of slavery.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2023</p><h3 class=\"cfhg-milestone__title\">75 years of Windrush</h3><p>A free exhibition at Solihull Library through October, honouring the Windrush generation.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2025</p><h3 class=\"cfhg-milestone__title\">A visit from the Mayor</h3><p>The Mayor of Solihull visits our Black History Month exhibition and open day.</p></li></ol>",
+    "html": "<p>Some of our founder members are still on the committee today. Newer members have joined them, so between us we have a wide range of experience in researching ancestors across the Caribbean.</p><ol class=\"cfhg-milestones\"><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2008</p><h3 class=\"cfhg-milestone__title\">The group begins</h3><p>Courses in Caribbean family history are made from a ten-week British beginners’ class, reshaped for people with Caribbean heritage.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2010</p><h3 class=\"cfhg-milestone__title\">Working with WAWI</h3><p>We start working alongside the WAWI Project (Why Are West Indians in this Country). Together we host the Windrush Dinner and Dance every June.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2011</p><h3 class=\"cfhg-milestone__title\">Records at the library</h3><p>Solihull Libraries become a FamilySearch affiliate. Every Solihull library now gives free access to FamilySearch’s digitised records.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2012</p><h3 class=\"cfhg-milestone__title\">Who Do You Think You Are? Live</h3><p>The first of our five appearances at the UK’s largest family history show, which draws 10,000 to 15,000 visitors a year for talks, workshops and archive exhibitions.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2021</p><h3 class=\"cfhg-milestone__title\">Records unlocked</h3><p>Our Barbados group finds that registers they need on FamilySearch are locked, and asks for them to be opened. They can now be viewed anywhere in the world.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2022</p><h3 class=\"cfhg-milestone__title\">Our first open day</h3><p>A Black History Month exhibition and open day at Solihull Library, on tracing ancestors from the period of slavery.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2023</p><h3 class=\"cfhg-milestone__title\">75 years of Windrush</h3><p>A free exhibition at Solihull Library through October, honouring the Windrush generation.</p></li><li class=\"cfhg-milestone\"><p class=\"cfhg-milestone__year\">2025</p><h3 class=\"cfhg-milestone__title\">Honouring our Caribbean WWII veterans</h3><p>One of our most popular exhibitions, and other venues have asked to show it. The Mayor of Solihull also visits our Black History Month exhibition and open day.</p></li></ol>",
     "wide": true
    },
    {
@@ -96,7 +96,7 @@
     "style": "band",
     "image": "an-exhibition-at-the-library",
     "heading": "Our aim is to make Caribbean family history open to everyone.",
-    "html": "<p>That’s why our exhibitions and open days are free, why your first meeting is free, and why we meet on Zoom as well as in Solihull. Members now join us from across the UK, the USA, Jamaica and Trinidad.</p>",
+    "html": "<p>That’s why our exhibitions and open days are free, why your first meeting is free, and why we meet on Zoom as well as in Solihull. Members now join us from the UK, the USA and across the Caribbean.</p>",
     "buttons": [
      [
       "See what’s on",
@@ -150,7 +150,13 @@
     "id": "how",
     "heading": "How to join",
     "html": "<ol class=\"cfhg-join-steps\"><li class=\"cfhg-join-step\"><h3 class=\"cfhg-join-step__title\">Come along for free</h3><p>Your first visit is free, at Solihull Core Library or on Zoom. Bring a name, a photograph or a question, and see if we’re for you.</p></li><li class=\"cfhg-join-step\"><h3 class=\"cfhg-join-step__title\">Join online</h3><p>Membership is £20 a year, paid through <a href=\"https://www.parishchest.com/caribbean-family-history-group-5498.php\">the Parish Chest</a>. Or email us and we’ll tell you other ways to pay.</p></li><li class=\"cfhg-join-step\"><h3 class=\"cfhg-join-step__title\">Start researching with us</h3><p>We’ll send you the Zoom links, add you to the island research groups you’d like to join, and put your surnames on our list.</p></li></ol>",
-    "wide": true
+    "wide": true,
+    "buttons": [
+      [
+        "Join online",
+        "https://www.parishchest.com/caribbean-family-history-group-5498.php"
+      ]
+    ]
    },
    {
     "id": "cost",
@@ -186,7 +192,7 @@
     "wide": false,
     "style": "split",
     "aside_plain": true,
-    "aside_html": "<div class=\"cfhg-faq\"><details class=\"cfhg-faq__item\"><summary>Do I need any experience?</summary><p>No. Some of us started a few months ago. You don’t need a subscription either: a notebook, some patience and the people in your family who remember are enough to begin. <a href=\"/starting-your-family-tree/\">Start with the five steps</a>.</p></details><details class=\"cfhg-faq__item\"><summary>I don’t live near Solihull. Can I still join?</summary><p>Yes. Every meeting is on Zoom as well as in the library, and members join us from across the UK, the USA, Jamaica and Trinidad.</p></details><details class=\"cfhg-faq__item\"><summary>Can I come before I decide?</summary><p>Yes. Your first visit is free. After that it’s £5 a visit until you join.</p></details><details class=\"cfhg-faq__item\"><summary>How do I pay?</summary><p>Online through <a href=\"https://www.parishchest.com/caribbean-family-history-group-5498.php\">the Parish Chest</a>. If you’d rather pay another way, email us ({email}).</p></details><details class=\"cfhg-faq__item\"><summary>Who runs the group?</summary><p>Volunteers. Our committee is elected at the AGM every May, and new people are always welcome to help.</p></details></div>",
+    "aside_html": "<div class=\"cfhg-faq\"><details class=\"cfhg-faq__item\"><summary>Do I need any experience?</summary><p>No. Some of us started a few months ago. You don’t need a subscription either: a notebook, some patience and the people in your family who remember are enough to begin. <a href=\"/starting-your-family-tree/\">Start with the five steps</a>.</p></details><details class=\"cfhg-faq__item\"><summary>I don’t live near Solihull. Can I still join?</summary><p>Yes. Every meeting is on Zoom as well as in the library, and members join us from the UK, the USA and across the Caribbean.</p></details><details class=\"cfhg-faq__item\"><summary>Can I come before I decide?</summary><p>Yes. Your first visit is free. After that it’s £5 a visit until you join.</p></details><details class=\"cfhg-faq__item\"><summary>How do I pay?</summary><p>Online through <a href=\"https://www.parishchest.com/caribbean-family-history-group-5498.php\">the Parish Chest</a>. If you’d rather pay another way, email us ({email}).</p></details><details class=\"cfhg-faq__item\"><summary>Who runs the group?</summary><p>Volunteers. Our committee is elected at the AGM every May, and new people are always welcome to help.</p></details></div>",
     "buttons": [
      [
       "Ask us a question",
@@ -195,7 +201,7 @@
     ]
    }
   ],
-  "intro": "We’re a friendly group of volunteers. Some of us are experts in a particular island or in military records; some started a few months ago. Everyone is welcome.",
+  "intro": "We’re a friendly group of volunteers. Some of us are experts in a particular island, and we can guide you on military records; some started a few months ago. Everyone is welcome.",
   "hero_buttons": [
    [
     "Come to a meeting",

@@ -190,7 +190,7 @@ function cfhg_site_surname_ribbon_shortcode( $atts ) {
 	$atts  = shortcode_atts(
 		array(
 			'island' => '',
-			'label'  => __( 'Names our members are tracing', 'cfhg-site' ),
+			'label'  => __( 'Some of the family names our members are tracing', 'cfhg-site' ),
 			'url'    => '',
 		),
 		$atts,

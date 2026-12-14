@@ -20,6 +20,25 @@ defined( 'ABSPATH' ) || exit;
  */
 function cfhg_image_manifest() {
 	return array(
+		/* Island photographs sent in by the group, December 2026. */
+		'island-jamaica-photo'                        => array(
+			'sizes' => array( 768 => 512, 1536 => 1024 ),
+			'alt'   => __( 'A sheltered bay on the Jamaican coast seen through palm fronds and tree ferns, with boats moored beside a small wooded island.', 'cfhg' ),
+			'focus' => '45% 50%',
+			'ext'   => 'webp',
+		),
+		'island-barbados-photo'                       => array(
+			'sizes' => array( 768 => 512, 1536 => 1024 ),
+			'alt'   => __( 'The Parliament Buildings in Bridgetown, Barbados: coral-stone buildings and a clock tower hung with blue and gold banners.', 'cfhg' ),
+			'focus' => '60% 45%',
+			'ext'   => 'webp',
+		),
+		'island-st-kitts-nevis-photo'                 => array(
+			'sizes' => array( 768 => 512, 1536 => 1024 ),
+			'alt'   => __( 'The twin towers and rose window of the Co-Cathedral of the Immaculate Conception in Basseterre, St Kitts, against a blue sky.', 'cfhg' ),
+			'focus' => '50% 35%',
+			'ext'   => 'webp',
+		),
 		/* Island illustrations (from Option C's set, generated for the group). */
 		'island-jamaica-blue-mountains'               => array(
 			'sizes' => array( 768 => 512, 1536 => 1024 ),
