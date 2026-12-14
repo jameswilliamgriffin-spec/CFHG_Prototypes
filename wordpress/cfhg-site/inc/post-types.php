@@ -156,7 +156,7 @@ function cfhg_site_seed_terms() {
 			'main'                => __( 'Main group', 'cfhg-site' ),
 			'jamaica'             => __( 'Jamaica sub-group', 'cfhg-site' ),
 			'barbados'            => __( 'Barbados sub-group', 'cfhg-site' ),
-			'st-kitts-and-nevis'  => __( 'St Kitts and Nevis sub-group', 'cfhg-site' ),
+			'st-kitts-and-nevis'  => __( 'St Kitts, Nevis and Anguilla sub-group', 'cfhg-site' ),
 		),
 		'cfhg_event_type'  => array(
 			'meeting'    => __( 'Meeting', 'cfhg-site' ),

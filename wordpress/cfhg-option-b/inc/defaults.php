@@ -87,7 +87,7 @@ function cfhg_defaults() {
 				__( '40+ | years: the longest any of us has been researching | pocket-watch', 'cfhg' ),
 				__( '2011 | the year Solihull Libraries became a FamilySearch affiliate | book-stack', 'cfhg' ),
 				__( '9 | main meetings a year, and our island sub-groups meet regularly too | calendar', 'cfhg' ),
-				__( '3 | island sub-groups, for Jamaica, Barbados, and St Kitts and Nevis | three-islands', 'cfhg' ),
+				__( '3 | island sub-groups, for Jamaica, for Barbados, and for St Kitts, Nevis and Anguilla | three-islands', 'cfhg' ),
 			)
 		),
 
