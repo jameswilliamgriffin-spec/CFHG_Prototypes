@@ -6,17 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:Caribbean Family History Group
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cfhg-event-23@cfhg.local
-DTSTAMP:20261114T234729Z
-LAST-MODIFIED:20261114T234729Z
-DTSTART:20261128T140000Z
-DTEND:20261128T160000Z
-SUMMARY:Monthly meeting
+UID:cfhg-event-114@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20270227T140000Z
+DTEND:20270227T160000Z
+SUMMARY:Jamaica sub-group\, joint with the monthly meeting
 LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
   3RG
 DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
- ocal/whats-on/monthly-meeting-2026-11-28/
-URL:http://cfhg.local/whats-on/monthly-meeting-2026-11-28/
+ ocal/whats-on/jamaica-sub-group-joint-with-the-monthly-meeting-2027-02-27/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-joint-with-the-monthly-mee
+ ting-2027-02-27/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

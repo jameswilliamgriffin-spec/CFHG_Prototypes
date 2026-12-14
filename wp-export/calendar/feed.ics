@@ -48,17 +48,17 @@ URL:http://cfhg.local/whats-on/monthly-meeting-2026-11-28/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:cfhg-event-65@cfhg.local
-DTSTAMP:20261115T194108Z
-LAST-MODIFIED:20261115T194108Z
-DTSTART:20270116T140000Z
-DTEND:20270116T160000Z
-SUMMARY:Jamaica sub-group meeting (sample)
+UID:cfhg-event-113@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20270116T143000Z
+DTEND:20270116T163000Z
+SUMMARY:Jamaica sub-group meeting
 LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
   3RG
 DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
- ocal/whats-on/jamaica-sub-group-meeting-sample-2027-01-16/
-URL:http://cfhg.local/whats-on/jamaica-sub-group-meeting-sample-2027-01-16/
+ ocal/whats-on/jamaica-sub-group-meeting-2027-01-16/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-meeting-2027-01-16/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -106,6 +106,21 @@ URL:http://cfhg.local/whats-on/monthly-meeting-2027-02-27/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cfhg-event-114@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20270227T140000Z
+DTEND:20270227T160000Z
+SUMMARY:Jamaica sub-group\, joint with the monthly meeting
+LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
+  3RG
+DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
+ ocal/whats-on/jamaica-sub-group-joint-with-the-monthly-meeting-2027-02-27/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-joint-with-the-monthly-mee
+ ting-2027-02-27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:cfhg-event-26@cfhg.local
 DTSTAMP:20261114T234729Z
 LAST-MODIFIED:20261114T234729Z
@@ -117,6 +132,20 @@ LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
 DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
  ocal/whats-on/monthly-meeting-2027-03-27/
 URL:http://cfhg.local/whats-on/monthly-meeting-2027-03-27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cfhg-event-115@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20270410T133000Z
+DTEND:20270410T153000Z
+SUMMARY:Jamaica sub-group meeting
+LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
+  3RG
+DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
+ ocal/whats-on/jamaica-sub-group-meeting-2027-04-10/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-meeting-2027-04-10/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -134,6 +163,21 @@ URL:http://cfhg.local/whats-on/monthly-meeting-2027-04-24/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cfhg-event-116@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20270508T130000Z
+DTEND:20270508T150000Z
+SUMMARY:Jamaica sub-group\, joint with the AGM
+LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
+  3RG
+DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
+ ocal/whats-on/jamaica-sub-group-joint-with-the-agm-2027-05-08/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-joint-with-the-agm-2027-05
+ -08/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:cfhg-event-28@cfhg.local
 DTSTAMP:20261114T234729Z
 LAST-MODIFIED:20261114T234729Z
@@ -145,6 +189,21 @@ LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
 DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
  ocal/whats-on/monthly-meeting-2027-06-26/
 URL:http://cfhg.local/whats-on/monthly-meeting-2027-06-26/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cfhg-event-117@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20270626T130000Z
+DTEND:20270626T150000Z
+SUMMARY:Jamaica sub-group\, joint with the monthly meeting
+LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
+  3RG
+DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
+ ocal/whats-on/jamaica-sub-group-joint-with-the-monthly-meeting-2027-06-26/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-joint-with-the-monthly-mee
+ ting-2027-06-26/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -162,6 +221,35 @@ URL:http://cfhg.local/whats-on/monthly-meeting-2027-07-31/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cfhg-event-118@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20270731T130000Z
+DTEND:20270731T150000Z
+SUMMARY:Jamaica sub-group\, joint with the monthly meeting
+LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
+  3RG
+DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
+ ocal/whats-on/jamaica-sub-group-joint-with-the-monthly-meeting-2027-07-31/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-joint-with-the-monthly-mee
+ ting-2027-07-31/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cfhg-event-119@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20270911T133000Z
+DTEND:20270911T153000Z
+SUMMARY:Jamaica sub-group meeting
+LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
+  3RG
+DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
+ ocal/whats-on/jamaica-sub-group-meeting-2027-09-11/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-meeting-2027-09-11/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:cfhg-event-30@cfhg.local
 DTSTAMP:20261114T234729Z
 LAST-MODIFIED:20261114T234729Z
@@ -173,6 +261,20 @@ LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
 DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
  ocal/whats-on/monthly-meeting-2027-09-25/
 URL:http://cfhg.local/whats-on/monthly-meeting-2027-09-25/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cfhg-event-120@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20271016T133000Z
+DTEND:20271016T153000Z
+SUMMARY:Jamaica sub-group meeting
+LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
+  3RG
+DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
+ ocal/whats-on/jamaica-sub-group-meeting-2027-10-16/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-meeting-2027-10-16/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -201,6 +303,21 @@ LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
 DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
  ocal/whats-on/monthly-meeting-2027-11-27/
 URL:http://cfhg.local/whats-on/monthly-meeting-2027-11-27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cfhg-event-121@cfhg.local
+DTSTAMP:20261209T234554Z
+LAST-MODIFIED:20261209T234554Z
+DTSTART:20271127T140000Z
+DTEND:20271127T160000Z
+SUMMARY:Jamaica sub-group\, joint with the monthly meeting
+LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
+  3RG
+DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
+ ocal/whats-on/jamaica-sub-group-joint-with-the-monthly-meeting-2027-11-27/
+URL:http://cfhg.local/whats-on/jamaica-sub-group-joint-with-the-monthly-mee
+ ting-2027-11-27/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
