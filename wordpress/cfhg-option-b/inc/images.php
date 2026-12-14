@@ -39,6 +39,13 @@ function cfhg_image_manifest() {
 			'focus' => '50% 35%',
 			'ext'   => 'webp',
 		),
+		/* No member's photo of Trinidad and Tobago yet: this one is AI-generated. Replace it when one arrives. */
+		'island-trinidad-photo'                       => array(
+			'sizes' => array( 768 => 512, 1536 => 1024 ),
+			'alt'   => __( 'A curving sandy bay below forested hills on the north coast of Trinidad, with fishing boats pulled up on the beach.', 'cfhg' ),
+			'focus' => '60% 50%',
+			'ext'   => 'webp',
+		),
 		/* Island illustrations (from Option C's set, generated for the group). */
 		'island-jamaica-blue-mountains'               => array(
 			'sizes' => array( 768 => 512, 1536 => 1024 ),
