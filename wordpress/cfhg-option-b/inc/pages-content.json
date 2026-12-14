@@ -9,9 +9,22 @@
    {
     "id": "islands",
     "heading": "Research by island",
-    "html": "<p>Each guide covers the key records, the archives, what you can search online, and the surnames members are researching there. Each has a “Where should I look?” tool: tell it who you’re looking for and roughly when, and it suggests the records to try first.</p>",
-    "shortcodes": [
-     "[cfhg_island_cards]"
+    "html": "<p>Our members have put together online guides for Jamaica, Barbados, St Kitts and Nevis, and Trinidad and Tobago: the key records and archives, the parishes, the surnames members are researching, and a “Where should I look?” tool that suggests the records to try first.</p><p>You don’t have to do it on your own, either. Bring your questions to a meeting, at Solihull Core Library or on Zoom, and we’ll help you in person.</p><p>The island guides are for members. Membership is £20 a year, and your first meeting is free.</p>",
+    "shortcodes": [],
+    "buttons": [
+     [
+      "Join us",
+      "/join/"
+     ],
+     [
+      "Come to a meeting",
+      "/whats-on/"
+     ]
+    ],
+    "style": "split",
+    "aside_plain": true,
+    "aside": [
+     "[cfhg_island_slider]"
     ]
    },
    {
@@ -152,10 +165,10 @@
     "html": "<ol class=\"cfhg-join-steps\"><li class=\"cfhg-join-step\"><h3 class=\"cfhg-join-step__title\">Come along for free</h3><p>Your first visit is free, at Solihull Core Library or on Zoom. Bring a name, a photograph or a question, and see if we’re for you.</p></li><li class=\"cfhg-join-step\"><h3 class=\"cfhg-join-step__title\">Join online</h3><p>Membership is £20 a year, paid through <a href=\"https://www.parishchest.com/caribbean-family-history-group-5498.php\">the Parish Chest</a>. Or email us and we’ll tell you other ways to pay.</p></li><li class=\"cfhg-join-step\"><h3 class=\"cfhg-join-step__title\">Start researching with us</h3><p>We’ll send you the Zoom links, add you to the island research groups you’d like to join, and put your surnames on our list.</p></li></ol>",
     "wide": true,
     "buttons": [
-      [
-        "Join online",
-        "https://www.parishchest.com/caribbean-family-history-group-5498.php"
-      ]
+     [
+      "Join online",
+      "https://www.parishchest.com/caribbean-family-history-group-5498.php"
+     ]
     ]
    },
    {

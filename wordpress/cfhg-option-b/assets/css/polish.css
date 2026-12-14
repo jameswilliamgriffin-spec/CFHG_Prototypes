@@ -1733,3 +1733,182 @@ ul.cfhg-jump {
 	font-size: 1.0625rem;
 	line-height: 1.6;
 }
+
+/* Research by island: a carousel of the island guides, one photograph at a
+   time ([cfhg_island_slider] in inc/pages.php, arrows in assets/js/polish.js). */
+.cfhg-slider {
+	position: relative;
+	width: 100%;
+}
+
+.cfhg-slider__track {
+	display: flex;
+	gap: var(--cfhg-gap);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	scrollbar-width: none;
+	overscroll-behavior-x: contain;
+	border-radius: var(--cfhg-r-lg);
+}
+
+.cfhg-slider__track::-webkit-scrollbar {
+	display: none;
+}
+
+.cfhg-slider__track:focus-visible {
+	outline: 3px solid var(--cfhg-ink);
+	outline-offset: 4px;
+}
+
+.cfhg-slider__slide {
+	flex: 0 0 100%;
+	scroll-snap-align: start;
+}
+
+.cfhg-slider__figure {
+	margin: 0;
+}
+
+.cfhg-slider__media {
+	position: relative;
+	display: block;
+	aspect-ratio: 3 / 2;
+	overflow: hidden;
+	border-radius: var(--cfhg-r-lg);
+	background: var(--cfhg-sand);
+}
+
+.cfhg-slider__media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.cfhg-slider__tag {
+	position: absolute;
+	top: 1rem;
+	left: 1rem;
+	padding: 0.4rem 0.85rem;
+	border-radius: 999px;
+	background: var(--cfhg-white);
+	color: var(--cfhg-ink);
+	font-size: var(--cfhg-fs-small);
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.cfhg-slider__caption {
+	display: grid;
+	gap: 0.4rem;
+	padding: 1.25rem 0.25rem 0;
+}
+
+.cfhg-slider__name {
+	font-family: var(--cfhg-font-display);
+	font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem);
+	font-weight: 600;
+	line-height: 1.1;
+	text-transform: uppercase;
+	color: var(--cfhg-ink);
+}
+
+.cfhg-slider__text {
+	max-width: 52ch;
+	color: var(--cfhg-ink-soft);
+	line-height: var(--cfhg-lh-body);
+}
+
+.cfhg-slider__controls {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	margin-top: 1.25rem;
+}
+
+.cfhg-slider__arrow {
+	display: inline-grid;
+	place-items: center;
+	width: 3rem;
+	height: 3rem;
+	padding: 0;
+	border: 2px solid var(--cfhg-ink);
+	border-radius: 50%;
+	background: transparent;
+	color: var(--cfhg-ink);
+	cursor: pointer;
+	transition: background-color var(--cfhg-dur) var(--cfhg-ease), color var(--cfhg-dur) var(--cfhg-ease);
+}
+
+.cfhg-slider__arrow:hover,
+.cfhg-slider__arrow:focus-visible {
+	background: var(--cfhg-ink);
+	color: var(--cfhg-white);
+}
+
+.cfhg-slider__arrow:focus-visible,
+.cfhg-slider__dot:focus-visible {
+	outline: 3px solid var(--cfhg-coral);
+	outline-offset: 3px;
+}
+
+.cfhg-slider__arrow[aria-disabled="true"] {
+	opacity: 0.35;
+	cursor: default;
+	background: transparent;
+	color: var(--cfhg-ink);
+}
+
+.cfhg-slider__arrow--prev .cfhg-arrow {
+	transform: scaleX(-1);
+}
+
+.cfhg-slider__dots {
+	display: flex;
+	gap: 0.15rem;
+	margin: 0 0 0 0.5rem;
+	padding: 0;
+	list-style: none;
+}
+
+.cfhg-slider__dot {
+	display: grid;
+	place-items: center;
+	width: 1.75rem;
+	height: 1.75rem;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	cursor: pointer;
+}
+
+.cfhg-slider__dot::before {
+	content: "";
+	width: 0.6rem;
+	height: 0.6rem;
+	border-radius: 999px;
+	background: var(--cfhg-line);
+	transition: width var(--cfhg-dur) var(--cfhg-ease), background-color var(--cfhg-dur) var(--cfhg-ease);
+}
+
+.cfhg-slider__dot[aria-current="true"]::before {
+	width: 1.5rem;
+	background: var(--cfhg-coral);
+}
+
+.cfhg-slider__count {
+	margin-left: auto;
+	color: var(--cfhg-ink-soft);
+	font-size: var(--cfhg-fs-small);
+	font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.cfhg-slider__track {
+		scroll-behavior: auto;
+	}
+}

@@ -475,6 +475,42 @@ add_shortcode(
 );
 
 /**
+ * [cfhg_island_slider]: the island guides as a carousel of photographs, one
+ * at a time, for the Research page. The guides themselves are for members,
+ * so the slides are pictures, not links: the section's buttons do the asking.
+ * It is a scroll-snap strip, so it swipes and scrolls without script;
+ * assets/js/polish.js adds the arrows, the dots and the "1 of 5" count.
+ */
+add_shortcode(
+	'cfhg_island_slider',
+	static function () {
+		$slides = array();
+		if ( function_exists( 'cfhg_site_island' ) ) {
+			foreach ( array( 'jamaica', 'barbados', 'st-kitts-and-nevis', 'trinidad-and-tobago' ) as $slug ) {
+				$guide = cfhg_site_island( $slug );
+				if ( $guide ) {
+					$slides[] = array( $guide['name'], $guide['illustration'], preg_split( '/(?<=[.!?])\s+/', trim( $guide['intro'] ) )[0] );
+				}
+			}
+		}
+		$slides[] = array( __( 'Other Caribbean islands', 'cfhg' ), 'marking-a-caribbean-map', __( 'From Anguilla to Guyana: the records that cover every island, and the surnames members are researching.', 'cfhg' ) );
+
+		$count = count( $slides );
+		$html  = '<div class="cfhg-slider" role="region" aria-roledescription="' . esc_attr__( 'carousel', 'cfhg' ) . '" aria-label="' . esc_attr__( 'Our island guides', 'cfhg' ) . '">'
+			. '<ul class="cfhg-slider__track" tabindex="0">';
+		foreach ( $slides as $i => $slide ) {
+			list( $name, $image, $text ) = $slide;
+			$html .= '<li class="cfhg-slider__slide" aria-roledescription="' . esc_attr__( 'slide', 'cfhg' ) . '" aria-label="' . esc_attr( sprintf( /* translators: 1: slide number, 2: number of slides */ __( '%1$d of %2$d', 'cfhg' ), $i + 1, $count ) ) . '">'
+				. '<figure class="cfhg-slider__figure"><span class="cfhg-slider__media">' . cfhg_theme_image( $image, array( 'sizes' => '(min-width: 1024px) 52vw, 92vw' ) )
+				. '<span class="cfhg-slider__tag">' . esc_html__( 'Members’ guide', 'cfhg' ) . '</span></span>'
+				. '<figcaption class="cfhg-slider__caption"><span class="cfhg-slider__name">' . esc_html( $name ) . '</span>'
+				. '<span class="cfhg-slider__text">' . esc_html( $text ) . '</span></figcaption></figure></li>';
+		}
+		return $html . '</ul></div>';
+	}
+);
+
+/**
  * Addresses that lead to a page which lives somewhere else. The Jamaica page
  * is at /jamaica/ until the Research section exists to hold it.
  *
