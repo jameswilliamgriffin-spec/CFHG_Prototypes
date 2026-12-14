@@ -76,22 +76,6 @@ URL:http://cfhg.local/whats-on/monthly-meeting-2027-01-30/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:cfhg-event-66@cfhg.local
-DTSTAMP:20261115T194108Z
-LAST-MODIFIED:20261115T194108Z
-DTSTART:20270220T140000Z
-DTEND:20270220T160000Z
-SUMMARY:Talk: finding your family in the Anglican registers (sample)
-LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
-  3RG
-DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
- ocal/whats-on/talk-finding-your-family-in-the-anglican-registers-sample-202
- 7-02-20/
-URL:http://cfhg.local/whats-on/talk-finding-your-family-in-the-anglican-reg
- isters-sample-2027-02-20/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:cfhg-event-25@cfhg.local
 DTSTAMP:20261114T234729Z
 LAST-MODIFIED:20261114T234729Z
@@ -175,6 +159,20 @@ DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
  ocal/whats-on/jamaica-sub-group-joint-with-the-agm-2027-05-08/
 URL:http://cfhg.local/whats-on/jamaica-sub-group-joint-with-the-agm-2027-05
  -08/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cfhg-event-126@cfhg.local
+DTSTAMP:20261214T201355Z
+LAST-MODIFIED:20261214T201355Z
+DTSTART:20270508T130000Z
+DTEND:20270508T150000Z
+SUMMARY:Annual general meeting
+LOCATION:Solihull Core Library\, first floor computer room\, Solihull\, B91
+  3RG
+DESCRIPTION:On Zoom. Email us and we’ll send you the link.\nhttp://cfhg.l
+ ocal/whats-on/annual-general-meeting-2027-05-08/
+URL:http://cfhg.local/whats-on/annual-general-meeting-2027-05-08/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
